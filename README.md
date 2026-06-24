@@ -195,12 +195,8 @@ The following engineering challenges were identified and resolved during develop
 
 ---
 
-## 👨‍💻 Team CogniCare
-
-| Member            | Role               | Key Contribution                                                |
-| ----------------- | ------------------ | --------------------------------------------------------------- |
-| **Yash**          | DevOps Lead        | Project setup, environment configuration, and execution scripts |
-| **Skandh Handa**  | Vision Engineer    | Local OCR engine implementation using Ollama                    |
-| **Vedansh Tyagi** | AI Engineer        | Gemini integration and prompt engineering                       |
-| **Shubhankar**    | Systems Integrator | Main application logic and engine orchestration                 |
-| **Vinayak Gupta** | UI/UX Architect    | Design system, custom CSS, and visual identity                  |
+## 💡 What We Solved
+PrescriptoRead addresses three major challenges in medical document accessibility:
+1. **Privacy:** By implementing local OCR via Ollama, we ensure sensitive medical images never leave the user's device.
+2. **Complexity:** Our Gemini-powered pipeline translates medical jargon into clear, actionable, and reassuring patient reports.
+3. **Robustness:** We implemented a multi-model failover system to ensure reliable analysis even if specific AI models are unavailable.
